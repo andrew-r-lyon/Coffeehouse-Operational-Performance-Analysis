@@ -33,6 +33,9 @@ Two of the top five products sold (based on units sold and revenue) were house s
 2. **Annual sales are lowest in July, and highest in October.**
 July only accounted for 6% of annual revenue for 2025, and 7% for 2026. October consistently accounted for over 10%. I implemented a summer schedule of reduced operating hours to accomodate (see [Operating Hour Optimization](link) for more details).
 
+<img width="249" height="226" alt="Item sales by month" src="https://github.com/user-attachments/assets/eb77ba23-d0c0-4693-a7a0-5eceaed5f2e5" />
+
+
 ## Next Steps 
 
 Because I was the general manager, I had full operational authority to execute my own recommendations and follow up for further analysis. If I were to continue this project, I would:
