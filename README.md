@@ -27,6 +27,9 @@ The analysis established a consolidated reporting framework for evaluating coffe
 1. **House specialties outperform seasonal drinks.**
 Two of the top five products sold (based on units sold and revenue) were house specialties, and by category, they accounted for 20% of sales, while seasonals only accounted for 10%. Because of this and customer feedback, I choose drinks from the seasonal menu to market as specialties that earn a permanent spot on the menu.
 
+<img width="338" height="209" alt="Product Rank Table" src="https://github.com/user-attachments/assets/7644e3aa-97d2-4377-84ae-f1d5437d18c3" />
+
+
 2. **Annual sales are lowest in July, and highest in October.**
 July only accounted for 6% of annual revenue for 2025, and 7% for 2026. October consistently accounted for over 10%. I implemented a summer schedule of reduced operating hours to accomodate (see [Operating Hour Optimization](link) for more details).
 
